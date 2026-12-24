@@ -39,10 +39,11 @@ Print `Hello, World!` to stdout.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-24T03:48:28.036Z  
+**Submitted:** 2026-12-24T03:49:22.593Z  
 
 ```py
-print("Hello, World!")
+my_string="Hello, World!"
+print(my_string)
 
 ```
 
